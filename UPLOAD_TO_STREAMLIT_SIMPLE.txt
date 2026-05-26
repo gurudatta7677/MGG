@@ -1,0 +1,171 @@
+╔══════════════════════════════════════════════════════════════════════════╗
+║              📊 UPLOAD CSV + APP TO STREAMLIT - SIMPLE STEPS              ║
+╚══════════════════════════════════════════════════════════════════════════╝
+
+YOU HAVE 7 FILES TO UPLOAD:
+════════════════════════════════════════════════════════════════════════════
+
+✅ streamlit_app.py (the dashboard code)
+✅ mortgage_to_gdp.csv
+✅ npl_ratios.csv
+✅ household_debt.csv
+✅ hpi_growth.csv
+✅ regulatory_framework.csv
+✅ requirements.txt
+
+════════════════════════════════════════════════════════════════════════════
+
+⚡ STEP-BY-STEP (5 MINUTES):
+════════════════════════════════════════════════════════════════════════════
+
+STEP 1: DOWNLOAD ALL 7 FILES
+─────────────────────────────
+1. Click each file above and download
+2. Save all 7 files in ONE folder on your computer
+3. Folder name: "streamlit-dashboard"
+
+STEP 2: CREATE GITHUB REPOSITORY
+──────────────────────────────────
+1. Go to github.com (login/create account if needed)
+2. Click "New" (top left corner)
+3. Repository name: streamlit-dashboard
+4. Description: "Mortgage markets interactive dashboard"
+5. Choose PUBLIC
+6. Click "Create Repository"
+
+STEP 3: UPLOAD FILES TO GITHUB
+────────────────────────────────
+1. In your new repo, click "Add file" → "Upload files"
+2. Drag & drop all 7 files OR click "choose your files"
+3. Select all 7 files from your computer
+4. Scroll down, click "Commit changes"
+5. DONE! Files are on GitHub ✅
+
+STEP 4: DEPLOY TO STREAMLIT CLOUD
+────────────────────────────────────
+1. Go to streamlit.io/cloud
+2. Click "Create app"
+3. Login with GitHub
+4. Select your repository: "streamlit-dashboard"
+5. Branch: "main"
+6. File path: "streamlit_app.py"
+7. Click "Deploy"
+8. WAIT 1-2 MINUTES...
+9. Your dashboard is LIVE! 🎉
+
+════════════════════════════════════════════════════════════════════════════
+
+✅ YOUR LIVE DASHBOARD URL:
+════════════════════════════════════════════════════════════════════════════
+
+After deployment, you'll get a link like:
+
+https://your-username-streamlit-dashboard.streamlit.app
+
+Share this URL with your recruiter!
+
+════════════════════════════════════════════════════════════════════════════
+
+📊 WHAT THE DASHBOARD SHOWS:
+════════════════════════════════════════════════════════════════════════════
+
+✓ Mortgage-to-GDP trends (2013-2024)
+✓ NPL ratios comparison
+✓ Household debt evolution
+✓ Housing price index growth
+✓ Regulatory framework comparison
+✓ Key metrics cards (Singapore, UAE, India)
+✓ Interactive country filter
+✓ Download buttons for each CSV
+
+════════════════════════════════════════════════════════════════════════════
+
+🎯 FILE CHECKLIST:
+════════════════════════════════════════════════════════════════════════════
+
+Before uploading to GitHub, verify you have:
+
+☐ streamlit_app.py
+☐ mortgage_to_gdp.csv
+☐ npl_ratios.csv
+☐ household_debt.csv
+☐ hpi_growth.csv
+☐ regulatory_framework.csv
+☐ requirements.txt
+
+All 7 files must be in the SAME GitHub repo (root level)!
+
+════════════════════════════════════════════════════════════════════════════
+
+🚨 TROUBLESHOOTING:
+════════════════════════════════════════════════════════════════════════════
+
+"Dashboard not loading"
+→ Wait 2-3 minutes, refresh page
+→ Check all files are in GitHub repo
+
+"Charts not showing"
+→ Refresh the page
+→ Check CSV filenames are exactly correct
+
+"Can't deploy"
+→ Make sure all 7 files are in root directory
+→ Check requirements.txt filename (no spaces)
+
+"CSV files not found"
+→ All CSV files MUST be in same folder as streamlit_app.py
+→ GitHub repo structure must be flat (no subfolders)
+
+════════════════════════════════════════════════════════════════════════════
+
+💡 TIPS:
+════════════════════════════════════════════════════════════════════════════
+
+✓ Create GitHub repo BEFORE uploading files
+✓ Upload files via "Upload files" button (easiest method)
+✓ Don't use Git command line (too complicated)
+✓ Wait 1-2 minutes after clicking Deploy
+✓ Test the dashboard in incognito/private mode
+
+════════════════════════════════════════════════════════════════════════════
+
+🎤 WHEN RECRUITER ASKS:
+════════════════════════════════════════════════════════════════════════════
+
+"Can you show me your research?"
+
+You say: "Sure! I built an interactive Streamlit dashboard with all the data."
+
+Then share: https://your-username-streamlit-dashboard.streamlit.app
+
+They click → See professional dashboard with live charts ✅
+
+════════════════════════════════════════════════════════════════════════════
+
+⏱️ TIME BREAKDOWN:
+════════════════════════════════════════════════════════════════════════════
+
+Download files: 2 minutes
+Create GitHub repo: 2 minutes
+Upload to GitHub: 2 minutes
+Deploy to Streamlit: 1 minute
+Wait for deployment: 2 minutes
+
+TOTAL: 9 minutes ✅
+
+════════════════════════════════════════════════════════════════════════════
+
+🎉 YOU'RE DONE!
+════════════════════════════════════════════════════════════════════════════
+
+After deployment:
+✅ You have a live dashboard
+✅ Share one URL with recruiter
+✅ They can see all your data
+✅ Interactive and professional
+✅ Shows technical skills
+✅ Impresses every time!
+
+Ready? Download files and start! 🚀
+
+════════════════════════════════════════════════════════════════════════════
